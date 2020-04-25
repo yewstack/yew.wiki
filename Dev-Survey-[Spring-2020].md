@@ -15,7 +15,7 @@ Over 100 developers spent an average of 10min to fill out the survey
 - Devs use Yew because it's fast, easy to use, and architected well
 - Devs love that they can use Rust for both client & server to write type-safe applications
 - Devs are mostly using Yew for hobby projects, but will build serious projects when it's production-ready
-- Devs are most excited for [Functional Components](https://github.com/yewstack/yew/issues/1026), [Component Library](https://github.com/yewstack/yew/issues/795), [Better State Management](https://github.com/yewstack/yew/issues/576) and [Server Side Rendering](https://github.com/yewstack/yew/issues/41)
+- Devs are most excited for [Functional Components](https://github.com/yewstack/yew/projects/3), [Component Library](https://github.com/yewstack/yew/issues/795), [Better State Management](https://github.com/yewstack/yew/issues/576) and [Server Side Rendering](https://github.com/yewstack/yew/issues/41)
 - Yew struggles with documentation, IDE support for `html!`, JS interop, compile time, and too much boilerplate
 - Yew should focus on production readiness, documentation, tutorial, and performance
 - Yew should invest its Open Collective funds into bounties for contributions
