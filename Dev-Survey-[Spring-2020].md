@@ -23,12 +23,15 @@ Over 100 developers spent an average of 10min to fill out the survey
 ## Action Items
 - ☑️ ~Summarize results~
 - ☑️ ~Add `#getting-started` channel in Discord~
+- ☑️ ~Start [Bounty Program](https://issuehunt.io/r/yewstack/yew/)~
 - Help devs discover full-featured Yew examples
 - Make `yewtil` DSL more prominent as an `html!` alternative
 - Add top requested features to roadmap
 - Improve visibility into progress of major features
+  - ☑️ ~Create [function components / hooks api tracking project](https://github.com/yewstack/yew/projects/3)~
+  - ☑️ ~Create [server side rendering tracking project](https://github.com/yewstack/yew/projects/5)~
+  - ☑️ ~Create [component library tracking project](https://github.com/yewstack/yew/projects/4)~
 - Figure out what production-readiness entails
-- Start Bounty Program
 - Gender pronoun policy
 
 ## Results
