@@ -137,8 +137,8 @@ Multiple choice answers: [Dev Survey.pdf](https://static.yew.rs/spring-2020-surv
 ### Cool Project Ideas
 (In no particular order)
 
-- Reddit
-- Dashboard
+- Reddit clone
+- Real-time Dashboards
 - Digital Audio Workstation
 - Wiki
 - Websocket powered app
