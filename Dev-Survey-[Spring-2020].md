@@ -24,7 +24,7 @@ Over 100 developers spent an average of 10min to fill out the survey
 - ☑️ ~Summarize results~
 - ☑️ ~Add `#getting-started` channel in Discord~
 - ☑️ ~Start [Bounty Program](https://issuehunt.io/r/yewstack/yew/)~
-- Help devs discover full-featured Yew examples
+- ☑️ ~Help devs discover full-featured Yew examples by adding links to `awesome-yew`~
 - Make `yewtil` DSL more prominent as an `html!` alternative
 - Add top requested features to roadmap
 - Improve visibility into progress of major features
@@ -32,7 +32,7 @@ Over 100 developers spent an average of 10min to fill out the survey
   - ☑️ ~Create [server side rendering tracking project](https://github.com/yewstack/yew/projects/5)~
   - ☑️ ~Create [component library tracking project](https://github.com/yewstack/yew/projects/4)~
 - Figure out what production-readiness entails
-- Gender pronoun policy
+- ☑️ ~Update Code of Conduct to latest version of contributor covenant~
 
 ## Results
 Multiple choice answers: [Dev Survey.pdf](https://static.yew.rs/spring-2020-survey.pdf)
