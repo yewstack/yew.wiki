@@ -26,7 +26,7 @@ Over 100 developers spent an average of 10min to fill out the survey
 - ☑️ ~Start [Bounty Program](https://issuehunt.io/r/yewstack/yew/)~
 - ☑️ ~Help devs discover full-featured Yew examples by adding links to `awesome-yew`~
 - ☑️ ~Make `yewtil` DSL more prominent by [creating an issue](https://github.com/yewstack/yew/issues/1183) calling for someone to bring it back to life~
-- ☑️ ~Add top requested features to roadmap~
+- ☑️ ~Add top requested features to the [Roadmap](https://yew.rs/docs/more/roadmap)~
 - Improve visibility into progress of major features
   - ☑️ ~Create [function components / hooks api tracking project](https://github.com/yewstack/yew/projects/3)~
   - ☑️ ~Create [server side rendering tracking project](https://github.com/yewstack/yew/projects/5)~
