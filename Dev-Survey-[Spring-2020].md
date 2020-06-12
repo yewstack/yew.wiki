@@ -33,6 +33,7 @@ Over 100 developers spent an average of 10min to fill out the survey
   - ☑️ ~Create [component library tracking project](https://github.com/yewstack/yew/projects/4)~
 - Figure out what production-readiness entails
 - ☑️ ~Update Code of Conduct to latest version of contributor covenant~
+- ☑️ ~Express that contributors should use the preferred pronouns of community members~ [PR](https://github.com/yewstack/yew/pull/1303)
 
 ## Results
 Multiple choice answers: [Dev Survey.pdf](https://static.yew.rs/spring-2020-survey.pdf)
