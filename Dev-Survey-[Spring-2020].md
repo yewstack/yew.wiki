@@ -28,10 +28,20 @@ Over 100 developers spent an average of 10min to fill out the survey
 - ☑️ ~Make `yewtil` DSL more prominent by [creating an issue](https://github.com/yewstack/yew/issues/1183) calling for someone to bring it back to life~
 - ☑️ ~Add top requested features to the [Roadmap](https://yew.rs/docs/more/roadmap)~
 - Improve visibility into progress of major features
-  - ☑️ ~Create [function components / hooks api tracking project](https://github.com/yewstack/yew/projects/3)~
-  - ☑️ ~Create [server side rendering tracking project](https://github.com/yewstack/yew/projects/5)~
-  - ☑️ ~Create [component library tracking project](https://github.com/yewstack/yew/projects/4)~
-- Figure out what production-readiness entails
+  - ☑️ ~Create ["Functional Components + Hooks"](https://github.com/yewstack/yew/projects/3) tracking project~
+  - ☑️ ~Create ["Component Library"](https://github.com/yewstack/yew/projects/4) tracking project~
+  - ☑️ ~Create ["Server Side Rendering"](https://github.com/yewstack/yew/projects/5) tracking project~
+  - ☑️ ~Create ["Pain Point: Agents"](https://github.com/yewstack/yew/projects/6) tracking project~
+  - ☑️ ~Create ["Pain Point: Performance"](https://github.com/yewstack/yew/projects/7) tracking project~
+  - Create "Pain Point: Fetch API" tracking project
+  - Create "Pain Point: Project Setup" tracking project
+  - Create "Pain Point: Binary size" tracking project
+  - Create "Pain Point: Services" tracking project
+  - Create "State Management" tracking project
+  - Create "Yew CLI" tracking project
+  - Create "Production Readiness" tracking project
+  - Create "Learn: Tutorial" tracking project
+  - Create "Learn: Examples" tracking project
 - ☑️ ~Update Code of Conduct to latest version of contributor covenant~
 - ☑️ ~Express that contributors should use the preferred pronouns of community members~ [PR](https://github.com/yewstack/yew/pull/1303)
 
