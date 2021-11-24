@@ -1,2 +1,2 @@
 - for some reason, vdom is integrated with scheduler (iirc) https://github.com/yewstack/yew/issues/758
-- Events
+- Events + props
